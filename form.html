@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    
+    <link rel="stylesheet" href="style.css" />
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css" />
+    
+    <title>Formulário</title>
+</head>
+<body>
+    <h1 class="titulo">Formulário de Inscrição</h1>
+    
+    <div class="container">
+        
+        <form id="registro" class="form">
+            
+            <div class="campo-formulario">
+                <label for="usuario">Nome de Usuário: </label>
+                <input type="text" name="usuario" id="usuario" autocomplete="off">
+                <small></small> </div>
+
+            <div class="campo-formulario">
+                <label for="email">E-mail:</label>
+                <input type="text" name="email" id="email" autocomplete="off">
+                <small></small>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="senha">Senha: </label>
+                <div class="campo-formulario input-group">
+                    <input type="password" name="senha" id="senha" autocomplete="off">
+                    <i class="bi bi-eye-slash" id="toggleSenha"></i> 
+                    <small></small>
+                </div>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="confirmacao-senha">Confirmação de Senha: </label>
+                <div class="campo-formulario input-group">
+                    <input type="password" name="confirmacao-senha" id="confirmacao-senha" autocomplete="off">
+                    <i class="bi bi-eye-slash" id="toggleConfirmacaoSenha"></i>
+                    <small></small>
+                </div>
+            </div>
+
+            <div class="campo-formulario">
+                <input class="btn" type="submit" value="Inscrever-se">
+            </div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

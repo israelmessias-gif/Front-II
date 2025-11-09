@@ -1,0 +1,178 @@
+/* Importa a fonte Open Sans do Google Fonts [cite: 239-243] */
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+
+/* Define variáveis (cores) [cite: 244-250] */
+:root {
+    /* Cores de erro e sucesso mantidas conforme solicitado */
+    --error-color: #dc3545; 
+    --success-color: #28a745; 
+    --warning-color: #ffc107;
+    /* Nova cor primária azul */
+    --primary-blue: #007bff;
+    --light-blue: #e9f5ff;
+    --dark-blue: #0056b3;
+}
+
+/* Zera as configurações padrão do navegador [cite: 251-256] */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo para o corpo da página [cite: 261-271] */
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    /* Fundo alterado para azul claro */
+    background-color: var(--light-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    margin: 0;
+}
+
+/* Estilo para o título (com gradiente) [cite: 276-278] */
+.titulo {
+    -webkit-text-fill-color: transparent;
+    /* Gradiente alterado para tons de azul */
+    background-image: linear-gradient(to right, #007bff 20%, #0056b3 60%, #007bff 80%, #0056b3);
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-family: Verdana, Tahoma, sans-serif;
+    font-size: 35px;
+    margin-top: 40px;
+}
+
+/* Estilo para o container (a "caixa" branca) [cite: 295-302] */
+.container {
+    background-color: #fff;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    width: 400px;
+}
+
+/* Estilo para a tag <form> [cite: 308-309] */
+.form {
+    padding: 10px 20px;
+}
+
+/* Estrutura de cada campo [cite: 345-352] */
+.campo-formulario {
+    margin-bottom: 5px;
+}
+
+.campo-formulario label {
+    display: block;
+    color: black;
+    margin-bottom: 5px;
+}
+
+/* Estilo para o campo de entrada (input) [cite: 329-339] */
+.campo-formulario input {
+    /* Borda alterada para um tom de azul mais suave */
+    border: solid 2px #b3d9ff;
+    padding: 10px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    display: block;
+    width: 100%; 
+}
+
+.campo-formulario input:focus {
+    outline: none;
+    /* Foco com a cor primária azul */
+    border-color: var(--primary-blue);
+}
+
+/* Estilos de validação */
+/* Borda vermelha quando há erro [cite: 315-318] */
+.campo-formulario.error input {
+    border-color: var(--error-color);
+}
+/* Borda verde quando está correto [cite: 319-320] */
+.campo-formulario.success input {
+    border-color: var(--success-color);
+}
+
+/* Estilo para as mensagens de erro (tag <small>) [cite: 321-323] */
+.campo-formulario small {
+    color: var(--error-color);
+    /* CORREÇÃO PRINCIPAL: Garante que a mensagem de erro seja exibida corretamente */
+    display: block; 
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+
+
+/* Estilo para o grupo de input e ícone (usado nas senhas) [cite: 359-367] */
+.input-group {
+    position: relative;
+}
+
+.bi-eye-slash {
+    position: absolute;
+    top: 15px; /* Ajuste manual para alinhar melhor o ícone */
+    right: 5%;
+    cursor: pointer;
+}
+
+/* Estilo para o botão de Registro [cite: 384] */
+.btn {
+    width: 75%;
+    padding: 3%;
+    border-radius: 20px;
+    /* Fundo e gradiente alterados para tons de azul */
+    background: var(--primary-blue);
+    background-image: linear-gradient(to right, #007bff 20%, #0056b3 60%, #007bff 80%, #0056b3);
+    color: #fff;
+    text-transform: uppercase;
+    margin-top: 20px;
+    border: none;
+    z-index: auto;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background: var(--dark-blue);
+}
+
+.btn:focus {
+    outline: none;
+}
+
+/* Estilos adicionais para distanciar os elementos no index.html */
+.header-content {
+    margin-bottom: 50px; /* Distância entre o nome e o link */
+    margin-top: 50px;
+    text-align: center;
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--primary-blue);
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-link:hover {
+    background-color: var(--dark-blue);
+    text-decoration: none;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.main-content {
+    margin-top: 20px;
+    text-align: center;
+}
+
+

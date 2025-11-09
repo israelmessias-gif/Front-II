@@ -1,0 +1,11 @@
+{
+    "timestamp": "2025-11-09T10:00:00Z",
+    "status": "success",
+    "message": "Dados do último envio de formulário.",
+    "data": {
+        "nome": "Exemplo de Nome",
+        "email": "exemplo@dominio.com",
+        "assunto": "Exemplo de Assunto",
+        "mensagem": "Esta é uma mensagem de exemplo para o último envio."
+    }
+}
